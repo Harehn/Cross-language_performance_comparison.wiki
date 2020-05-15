@@ -1,0 +1,1 @@
+![Ocaml basics](https://i.ibb.co/GWG9xZB/basic-ocaml.png)
