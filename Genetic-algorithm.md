@@ -11,7 +11,8 @@ This is quite straightforward. However, a change in the fitness function may lea
 We could possibly train a population to lose at a certain activity if the fitness function is (purposefully or not) set that way.
 
 3. ### Create New population with crossover and mutation
-    1. Crossover - Refers to the breeding section to distribute genes.
+    1. Crossover
+Refers to the breeding section to distribute genes.
 
     1. Mutation
 
