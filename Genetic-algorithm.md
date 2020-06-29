@@ -23,3 +23,14 @@ _One method of doing this would be having the mutation happening after the cross
 
 4. ### Next Generation
 Go back to step one if you want to keep training the specimens. Sometimes, the trend will not immediately converge. Depending on the fitness function, the algorithm may favor specimens with more stable results or immediate winnings over long term goals.
+
+# Variables
+Here are the variables you can tweak to get different results
+1. Fitness function
+    1. Weights of different actions/results
+    1. Amount of repetition to ascertain success percentage in a random environment
+1. Population size
+1. Mutation amount
+1. Mutation chance
+1. Breeding method
+1. Crossover method
