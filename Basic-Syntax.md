@@ -1,10 +1,10 @@
 # 1.0 Variables
-1. ### Integer
-1. ### String
-1. ### Floats/doubles
-1. ### Char
-1. ### Arrays
-1. ### Tuples
+* ### Integer
+* ### String
+* ### Floats/doubles
+* ### Char
+* ### Arrays
+* ### Tuples
 
 ## 1.1 Type and Type Casting
 ## 1.2 Operations (Arithmetic)
