@@ -1,3 +1,4 @@
+# List of Algorithms
 1. SelectionSort
 1. InsertionSort
 1. BubbleSort
@@ -6,3 +7,12 @@
 1. TreeSort
 1. CountSort
 1. GnomeSort
+
+# Properties
+1. Space complexity
+1. Time complexity
+1. How simple it is
+1. Implementation
+1. Uses
+1. Special facts
+1. In place sorting
