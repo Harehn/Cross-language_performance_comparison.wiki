@@ -2,4 +2,4 @@
 * Structures
 * [Sorting Algorithm](https://github.com/Harehn/Basics/wiki/Sorting-Algorithms)
 * GUI
-* AI
+* [AI](https://github.com/Harehn/Basics/wiki/Genetic-algorithm)
