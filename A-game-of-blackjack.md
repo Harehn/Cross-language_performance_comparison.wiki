@@ -35,3 +35,5 @@ There are a lot of variables that when changed had an impact
 2. Let the margin of victory or the final hand value affect the fitness function
 3. Implement a tournament style playoff to determine the fittest.
 3. Make the AI train against different types of players.
+
+For more on Genetic Mutation go [here](https://github.com/Harehn/Basics/wiki/Genetic-algorithm)
