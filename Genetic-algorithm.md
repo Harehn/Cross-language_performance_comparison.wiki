@@ -34,3 +34,5 @@ Here are the variables you can tweak to get different results
 1. Mutation chance
 1. Breeding method
 1. Crossover method
+
+For example, [A game of blackjack](https://github.com/Harehn/Basics/wiki/A-game-of-blackjack)
