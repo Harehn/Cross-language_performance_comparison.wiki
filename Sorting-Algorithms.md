@@ -6,7 +6,7 @@
 1. QuickSort
 1. TreeSort
 1. [CountSort](https://github.com/Harehn/Basics/wiki/CountSort)
-1. GnomeSort
+1. [GnomeSort](https://github.com/Harehn/Basics/wiki/GnomeSort)
 
 # Properties
 1. Space complexity
