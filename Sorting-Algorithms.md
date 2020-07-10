@@ -16,3 +16,8 @@
 1. Uses
 1. Special facts
 1. In place sorting
+
+# Mention
+Pseudocode
+Idea
+High level explanation of the implementation
