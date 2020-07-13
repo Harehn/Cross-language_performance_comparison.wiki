@@ -36,3 +36,9 @@ instead of `if a < b and b < c` do `if a < b < c`
 returns a list of attributes and methods of a object
 ### argument unpacking
 fun(*big_list)
+
+[Generators](https://www.youtube.com/watch?v=bD05uGo_sVI)
+
+[Decorators](https://www.youtube.com/watch?v=FsAPt_9Bf3U)
+
+[Tips](https://www.youtube.com/watch?v=C-gEQdGVXbk)
