@@ -4,7 +4,7 @@ The idea of the algorithm follows from natural selection. The fitness of a speci
 # Algorithm
 
 1. ### Initial population
-Start with a certain population. If this is the initial population, one of way of generating it can be either mutation of a default specimen.Another way would be breeding 2 standard specimen. Of course, we can also create a random population. We can also start with one default specimen for all the spots.
+Start with a certain population. If this is the initial population, one of the ways of generating it can be either mutation of a default specimen. Another way would be breeding 2 standard specimens. Of course, we can also create a random population. We can also start with one default specimen for all the spots.
 
 2. ### Selection (select 2 or N fittest from the population with highest fitness function)
 This is quite straightforward. However, a change in the fitness function may lead to unexpected results. 
@@ -28,10 +28,10 @@ Go back to step one if you want to keep training the specimens. Sometimes, the t
 Here are the variables you can tweak to get different results
 1. Fitness function
     1. Weights of different actions/results
-    1. Amount of repetition to ascertain success percentage in a random environment
+    1. Number of repetitions to ascertain success percentage in a random environment
 1. Population size
 1. Mutation amount
-1. Mutation chance
+1. Mutation probability
 1. Breeding method
 1. Crossover method
 
