@@ -4,7 +4,7 @@
 1. BubbleSort
 1. MergeSort
 1. QuickSort
-1. TreeSort
+1. [TreeSort](https://github.com/Harehn/Basics/wiki/TreeSort)
 1. [CountSort](https://github.com/Harehn/Basics/wiki/CountSort)
 1. [GnomeSort](https://github.com/Harehn/Basics/wiki/GnomeSort)
 
