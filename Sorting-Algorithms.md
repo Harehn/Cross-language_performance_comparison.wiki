@@ -1,7 +1,7 @@
 # List of Algorithms
 1. SelectionSort
 1. InsertionSort
-1. BubbleSort
+1. [BubbleSort](https://github.com/Harehn/Basics/wiki/BubbleSort)
 1. MergeSort
 1. QuickSort
 1. [TreeSort](https://github.com/Harehn/Basics/wiki/TreeSort)
