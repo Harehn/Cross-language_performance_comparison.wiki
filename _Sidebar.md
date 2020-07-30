@@ -1,5 +1,5 @@
 * [Basic Syntax](https://github.com/Harehn/Basics/wiki/Basic-Syntax)
-* Structures
+* [Structures](https://github.com/Harehn/Basics/wiki/Data-structures)
 * [Sorting Algorithm](https://github.com/Harehn/Basics/wiki/Sorting-Algorithms)
 * GUI
 * [AI](https://github.com/Harehn/Basics/wiki/Genetic-algorithm)
