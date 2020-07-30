@@ -1,5 +1,11 @@
-[Wikipedia](https://computersciencewiki.org/index.php/Abstract_data_structures)
+# Abstract data structures vs data structure
+Abstract data structures are concerned with the data stored and the methods to get and remove them. A data structure is more concerned with how the data is physically stored.
 
+Eg of abstract data strucure -> stack
+
+Eg of data strucure -> linked List
+
+# Types
 1. arrays(Circular array)
 1. stack
 1. queue
@@ -26,3 +32,5 @@
 2d array and array will be considered the same category. Binary tree and tree will be considered the same category.
 
 Categories (temporarily) removed: tuple, collections
+
+Resource: [Wikipedia](https://computersciencewiki.org/index.php/Abstract_data_structures)
