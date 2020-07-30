@@ -5,7 +5,7 @@
 1. queue
 1. linked list
 1. tree
-1. lists
+1. [lists](https://github.com/Harehn/Basics/wiki/List)
 1. dictionaries
 1. sets
 
