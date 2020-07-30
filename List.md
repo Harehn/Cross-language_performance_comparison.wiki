@@ -1,8 +1,8 @@
-* get(i)//  Returns thei-thelement (but doesn't remove it)
-* set(i,e)//  Replaces the i-th element with e
-* add(i,e)//  Inserts element e into the i-th position 
-* remove(i)//  Removes the i-th element from list
-* remove(e)//  Removes first occurrence of element e//   fromthe list (if it is there)
-* clear()//Empties the list.
-* isEmpty()//  Returns true if empty, false if not empty.
-* size()//Returns number of elements in thelist
+1. get(i)//  Returns thei-thelement (but doesn't remove it)
+1. set(i,e)//  Replaces the i-th element with e
+1. add(i,e)//  Inserts element e into the i-th position 
+1. remove(i)//  Removes the i-th element from list
+1. remove(e)//  Removes first occurrence of element e//   fromthe list (if it is there)
+1. clear()//Empties the list.
+1. isEmpty()//  Returns true if empty, false if not empty.
+1. size()//Returns number of elements in thelist
