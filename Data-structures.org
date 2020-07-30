@@ -1,0 +1,28 @@
+[Wikipedia](https://computersciencewiki.org/index.php/Abstract_data_structures)
+
+1. arrays(Circular array)
+1. stack
+1. queue
+1. linked list
+1. tree
+1. [lists](https://github.com/Harehn/Basics/wiki/List)
+1. dictionaries
+1. sets
+
+# Methods
+
+1. =get(i)=    // Returns thei-thelement (but doesn't remove it)
+1. =set(i,e)=  // Replaces the i-th element with e
+1. =add(i,e)= // Inserts element e into the i-th position   
+1. =remove(i)= // Removes the i-th element from list
+1. =remove(e)= // Removes first occurrence of element e// fromthe list (if it is there)
+1. =clear()=   //Empties the list.
+1. =isEmpty()= // Returns true if empty, false if not empty.
+1. =size()=    //Returns number of elements in thelist
+
+
+
+# Note
+2d array and array will be considered the same category. Binary tree and tree will be considered the same category.
+
+Categories (temporarily) removed: tuple, collections
