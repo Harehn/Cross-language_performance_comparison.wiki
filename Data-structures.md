@@ -5,6 +5,8 @@ Eg of abstract data strucure -> stack
 
 Eg of data strucure -> linked List
 
+The line is very much blurred for me and I will make updates that reflects my understanding
+
 # Types
 1. arrays(Circular array)
 1. stack
