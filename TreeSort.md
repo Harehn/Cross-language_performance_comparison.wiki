@@ -8,7 +8,7 @@ Insert all elements in the tree
 
 traverse the tree
 
-*Tree*
+### Tree
 
 _leftTree_
 
@@ -16,13 +16,13 @@ _rightTree_
 
 _value_
 
-Insert val
+### Insert val
 
 if valueNotInitialised():
 
 this.value = val
 
-elseif this.value > val:
+else if this.value > val:
 
 initialiseLeft()
 
