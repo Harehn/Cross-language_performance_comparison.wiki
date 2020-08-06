@@ -8,3 +8,4 @@ Instead of providing a fixed input and fixed output to test a function, it is mu
 ### Scaling the list by a factor or an increment and sorting gives same if the operations are reversed
 ### The input and output list are the same
 ### The output list is in order
+### If the array is not sorted in place, the initial array needs to be left as it was
