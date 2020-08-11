@@ -13,11 +13,11 @@ A `for` statement that doesn't break, goes into the `else` section
 in terminal type `help(module, function, keyword etc)`
 ### 7) Size of an object
 `sys.getsizeof(var)` gets the size occupied in memory. However, objects that are referred to are not counted in.
-### Chaining of comparison operators
+### 8) Chaining of comparison operators
 instead of `if a < b and b < c` do `if a < b < c`
-### 8) In place swapping
+### 9) In place swapping
 `x, y = y, x`
-### 9) Enum workaround
+### 10) Enum workaround
 `class Person:`
 
 `  Paul = 0`
@@ -30,11 +30,11 @@ instead of `if a < b and b < c` do `if a < b < c`
 
 `  Paul, Rose = range(2)`
 
-### 9) enumerate a list
+### 10) enumerate a list
 `for index, value in enumerate(big_list):`
-### 10) Dir function
+### 11) Dir function
 returns a list of attributes and methods of a object
-### 11) argument unpacking
+### 12) argument unpacking
 fun(*big_list)
 
 [Generators](https://www.youtube.com/watch?v=bD05uGo_sVI)
