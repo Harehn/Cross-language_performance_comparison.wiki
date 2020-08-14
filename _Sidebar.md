@@ -1,4 +1,4 @@
-#### <div align="center"> [Home](https://github.com/Harehn/Basics/wiki)</div>
+### <div align="center"> [Home](https://github.com/Harehn/Basics/wiki)</div>
 
 * [Basic Syntax](https://github.com/Harehn/Basics/wiki/Basic-Syntax)
 * [Languages](https://github.com/Harehn/Basics/wiki/Languages)
