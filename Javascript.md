@@ -1,0 +1,1 @@
+[Javascript tricks](https://github.com/Harehn/Basics/wiki/JavaScript-Tips-and-trick)
