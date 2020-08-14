@@ -11,7 +11,7 @@ The line is very much blurred for me and I will make updates that reflects my un
 1. arrays(Circular array)
 1. stack
 1. queue
-1. linked list
+1. [linked list](https://github.com/Harehn/Basics/wiki/Linked-list)
 1. tree
 1. [lists](https://github.com/Harehn/Basics/wiki/List)
 1. dictionaries
