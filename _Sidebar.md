@@ -1,3 +1,5 @@
+#### <div align="center"> [Home](https://github.com/Harehn/Basics/wiki)</div>
+
 * [Basic Syntax](https://github.com/Harehn/Basics/wiki/Basic-Syntax)
 * [Languages](https://github.com/Harehn/Basics/wiki/Languages)
 * [Structures](https://github.com/Harehn/Basics/wiki/Data-structures)
