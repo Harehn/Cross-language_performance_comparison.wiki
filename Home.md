@@ -22,3 +22,5 @@
 1. Important/useful standard libraries
 1. Versions existing
 1. Frameworks present
+
+[List of easy problems](https://github.com/Harehn/Basics/wiki/List-of-easy-problems)
