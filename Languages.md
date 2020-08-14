@@ -9,8 +9,6 @@
 ### Links
 [Python](https://github.com/Harehn/Basics/wiki/Python)
 
-[Python tricks](https://github.com/Harehn/Basics/wiki/Python-Tricks)
+[Ocaml](https://github.com/Harehn/Basics/wiki/OCaml)
 
-[Javascript tricks](https://github.com/Harehn/Basics/wiki/JavaScript-Tips-and-trick)
-
-[Running Ocaml Code](https://github.com/Harehn/Basics/wiki/Running-Ocaml-Code)
+[Javascript](https://github.com/Harehn/Basics/wiki/Javascript)
