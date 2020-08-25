@@ -1,5 +1,5 @@
 # Idea
-Instead of providing a fixed input and fixed output to test a function, it is much better and easier(lazier) to test for the properties. Idea taken from Lazy programmer's guide to testing(Need to check and link).
+Instead of providing a fixed input and fixed output to test a function, it is much better and easier(lazier) to test for the properties. Idea taken from [Lazy programmer's guide to testing](https://www.youtube.com/watch?v=IYzDFHx6QPY).
 
 <a name="properties"/> 
 
